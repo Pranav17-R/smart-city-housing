@@ -1,0 +1,17 @@
+[
+  {
+    "id": "045285f4-9002-4c05-991c-aa9a42beb751",
+    "title": "overflowing garbagge",
+    "description": "overflowing garbage sewage treatemnet required",
+    "location": "indiranagar",
+    "status": "Pending",
+    "imageUrl": "",
+    "reportedBy": {
+      "id": "8f9d68ad-b7b4-4a28-91fd-86efb2cd0550",
+      "name": "Pranav",
+      "email": "admin@admin.com"
+    },
+    "createdAt": "2026-04-10T19:09:52.682Z",
+    "updatedAt": "2026-04-10T19:09:52.682Z"
+  }
+]

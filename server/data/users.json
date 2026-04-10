@@ -1,0 +1,18 @@
+[
+  {
+    "id": "aa986c61-f370-40e1-aa3d-ecbb4bc5f99d",
+    "name": "System Admin",
+    "email": "admin@smartcity.local",
+    "password": "$2b$10$fukhDii2YCK4Ye4NymrIH.Lj.iteOocguTmICXwzODlmHrLQ5QpKe",
+    "role": "admin",
+    "createdAt": "2026-04-10T19:01:34.172Z"
+  },
+  {
+    "id": "8f9d68ad-b7b4-4a28-91fd-86efb2cd0550",
+    "name": "Pranav",
+    "email": "admin@admin.com",
+    "password": "$2b$10$15o5aWyFbtHyPgpcZdGXDuE5W3MGNKBLCki9w1Ec6xrItBECGxvNa",
+    "role": "user",
+    "createdAt": "2026-04-10T19:07:59.632Z"
+  }
+]
